@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What&#x27;s the Deal with Iron? | Wellness, Actually</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #1e5f5f;
+            padding: 15px 20px;
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .nav-brand {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .nav-links a {
+            margin-left: 25px;
+        }
+
+        /* Header */
+        header {
+            background-color: #2a7a7a;
+            padding: 50px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .episode-meta {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .episode-number {
+            background-color: rgba(255,255,255,0.2);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .episode-date {
+            opacity: 0.85;
+            font-size: 0.9rem;
+            padding: 4px 0;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Main content */
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 30px;
+            color: #2a7a7a;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        .episode-player {
+            background-color: #f0f8f8;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .episode-description {
+            background-color: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+        }
+
+        .episode-description h2 {
+            color: #2a7a7a;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .episode-description p {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+
+        .episode-description p:last-child {
+            margin-bottom: 0;
+        }
+
+        .transcript {
+            background-color: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+        }
+
+        .transcript h2 {
+            color: #2a7a7a;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+        }
+
+        .transcript-content {
+            line-height: 1.8;
+        }
+
+        .transcript-line {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .transcript-line strong {
+            color: #2a7a7a;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1e5f5f;
+            padding: 20px;
+            text-align: center;
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.5rem; }
+            nav .container { flex-direction: column; gap: 10px; }
+            .nav-links a { margin-left: 15px; }
+            .nav-links a:first-child { margin-left: 0; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="../index.html" class="nav-brand">Wellness, Actually</a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../episodes.html">Episodes</a>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <div class="container">
+            <div class="episode-meta">
+                <span class="episode-number">Episode 40</span>
+                <span class="episode-date">December 3, 2026</span>
+            </div>
+            <h1>What&#x27;s the Deal with Iron?</h1>
+        </div>
+    </header>
+
+    <main>
+        <a href="../episodes.html" class="back-link">&larr; Back to all episodes</a>
+
+        <div class="episode-player">
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/episode/0IPmHWJkI1IfeHH3bsYvx5?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="episode-description">
+            <h2>About This Episode</h2>
+            <p>This week, Emily and Perry channel their inner Arnies to discuss iron: the mineral we all need, a few of us don&#x27;t have enough of, and the rest of us are getting way too much unnecessarily. Why does the body need iron at all? Where does it come from? What are the dangers of low iron, and what&#x27;s even worse about having too much? Come pump <em>clap</em> yourself up with us.</p>
+            <p>Plus: advice for adults thinking about MMR boosters, a retracted paper on breastfeeding and codeine, and some happy news about GLP-1s and breast cancer.</p>
+            <p>Submit a clip for True, False, or Batsh*t Crazy! at wellnessactually.fm.</p>
+        </div>
+
+        <div class="transcript">
+            <h2>Transcript</h2>
+            <div class="transcript-content">
+                <p class="transcript-line"><strong>Perry:</strong> [00:00:01] Emily, do you know what the Mandela Effect is? Have you heard of this before?</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:00:06] Is it the one where, like, I think it&#x27;s the Berenstein bears versus the Berenstein bears?</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:00:12] Yeah. Yeah, exactly. It&#x27;s like we have a shared memory. Another example is like the evil queen in Snow White saying mirror, mirror on the wall. But actually she says magic mirror on the wall.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:00:23] No she doesn&#x27;t, but fine. Go ahead. Keep going.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:00:25] Or or Darth Vader saying, Luke, I am your father. But he actually says, no, I am your father. Um, okay. So people argue that because of, you know, because of stuff like this, um, we are like hopping timelines. Like we, we all existed in some weird timeline where he said, Luke, I&#x27;m your father. And then some, you know, they did a particle experiment at CERN or something. And now we&#x27;re in a new timeline where he says, no, I&#x27;m your father. I have a new one to add to the list. And it pertains to our topic today, which is ion. You may remember that dedicated listeners that I was very excited about [00:01:00] our ion episode because I could do my on the impression and I could say ion because I have distinct memories of Ani saying ion at various times in his career. So I went to like and Emily, first of all. Yes. Right. This is we all have a memory.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:01:17] I do. I do also remember this.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:01:19] Okay. He says ion.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:01:21] That&#x27;s why I didn&#x27;t push back when you said this.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:01:24] I spent the past week instead of researching the biology of ion. I have no idea what ion even is. I just looking for Ani quotes where he says ion in that way and I got nothing. He just glosses over it. He says like when I&#x27;m pumping iron and like it just goes on. This is the best I found. You ready? Listen. That&#x27;s it. Ion.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:01:46] Yeah. That&#x27;s not that&#x27;s not how I. It was in my head. So what you&#x27;re saying is we there&#x27;s a different we&#x27;re on a different timeline.</p>
+                <p class="transcript-line"><strong>Speaker 3:</strong> [00:01:53] Yeah yeah yeah.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:01:53] That&#x27;s why they&#x27;re somewhere where they say. Luke, I&#x27;m your father. Arnie says iron. And instead, in [00:02:00] our dumb timeline, he says.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:02:03] Well, today we&#x27;re going to say iron a lot and we&#x27;re going to talk about pumping it. Actually, I don&#x27;t think we&#x27;ll talk about pumping it. We&#x27;ll talk about how your body is pumping it around and you need it for things. Oh, I got you there. Wow, that was so great. We got to move on now because I&#x27;m not going to beat myself on that today. I&#x27;m Emily Oster, I&#x27;m an economist and a data expert.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:02:26] And I&#x27;m Perry Wilson. I&#x27;m a medical doctor.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:02:29] It&#x27;s Thursday, December 3rd, 2026. And this is Wellness, Actually.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:02:33] Because you&#x27;re getting a staggering amount of health and wellness information nowadays from every source imaginable. And some of it is awesome.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:02:41] And some of it is, well, actually bullshit. Fortunately, we&#x27;re both people who know how to read studies, how to parse the data, and can tell you what&#x27;s worth thinking about and what you can safely ignore.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:02:55] But before we dig in, a note that this podcast is for educational purposes and should not be construed as [00:03:00] medical advice. We don&#x27;t know your unique situation, so talk to your doctor for personal health decisions.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:03:06] This week we&#x27;re asking what&#x27;s the deal with iron? Iron Perry and I will give the official smash or pass and then we&#x27;ll play true or false or batshit crazy. But first let&#x27;s do the health news. Round up after the break.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:03:32] And we&#x27;re back with our health news of the week. Emily. We always have a debate whether we should talk about measles, because it&#x27;s important to talk about measles. And measles keeps growing and expanding. But at the same time, it&#x27;s like, okay, maybe we all know this and maybe we feel powerless to do anything about it. But there&#x27;s a lot of discussion now actually focusing on adults and whether there&#x27;s value in re-upping your MMR vaccine. So, so so what&#x27;s going on? [00:04:00] And should adults who got it as a child like me consider getting it again?</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:04:04] Yeah. Okay. So, uh, there&#x27;s like two different things going on here. One is a lot of adults have been going to their doctors and getting their MMR titers checked. So you can, there&#x27;s like a commercial version of a test like this where they&#x27;ll test you to see if you have, uh, effectively antibodies to, to MMR. Uh, these tests are not recommended. So the CDC doesn&#x27;t want you to have these tests. No one wants you to have these tests except the companies that sell them. And the reason is that they aren&#x27;t really a very good test for whether you have immunity. They test one thing, but many people have immunity. That&#x27;s sort of more like hidden basically in your memory cells than, uh, the kind of immunity you&#x27;d get in this test. So if someone suggests you have this test, like don&#x27;t bother, it&#x27;s probably going to tell you that you don&#x27;t have antibodies and that probably doesn&#x27;t mean anything. However, right now when kids get vaccinated, they get two doses of the [00:05:00] MMR. And the reason is that about 93% of people seroconvert generate immunity after one dose, at about 97% do after two doses.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:05:09] So most of the benefits in that first dose. But the second dose gives you something. And people who were born before 1989, I assume it was you, even though you look great. Uh, both of us were born before 1989 and we actually only got one dose. So there is a case for people in our age group, the sort of pre 1989 people to think about an MMR booster as a second dose. You don&#x27;t need a titer test for it. And it&#x27;s a small potential re-upping of, of immunity. But um, but it&#x27;s something that&#x27;s being discussed and that&#x27;s why it&#x27;s being discussed because we didn&#x27;t get that initial second dose. And so particularly if you&#x27;re in an area with a lot of measles with a large outbreak, I think it&#x27;s a more sensible approach. If you&#x27;re in a place with less, it may not be [00:06:00] worth it. So talk to your doctor. But that&#x27;s, that&#x27;s what&#x27;s kind of going on in the MMR booster conversation. And that&#x27;s why it&#x27;s specific to us. Uh, what are we. Elder. Elder. Millennial.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:06:11] Elder. Gen Xers. Xennials. Sometimes they say.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:06:14] I think we&#x27;re elder millennials. That&#x27;s what I think.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:06:16] It&#x27;s nice of you to say, but 1979 here.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:06:19] Yeah, 1980 here. So that&#x27;s me. Okay.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:06:21] My health system has not yet told us doctors that we need to get re-upped on MMR. And like, that&#x27;s often my threshold because they&#x27;re obviously quite conservative when it comes to healthcare professionals. And, and by conservative, I mean they want us to be vaccinated against everything. Um, so I think it&#x27;s probably not all the way there yet, but it&#x27;ll be, I mean, you know, certainly the risk benefit starts to lean more heavily to benefit the more cases of measles there are. And that&#x27;s the direction we&#x27;re going.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:06:48] Totally. It&#x27;s like another example of something where it&#x27;s like, ah, God.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:06:53] Like more of this or this.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:06:56] More of this. Okay. Um, so let&#x27;s talk about medical [00:07:00] journal retractions. So there was a, uh, a big New Yorker article about the retraction of a paper, uh, which had been published in The Lancet about use of codeine during breastfeeding. And this actually is a surprisingly big deal, although this is a surprisingly big deal, it had a surprisingly large effect on practice. So say more.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:07:26] Okay. In 2006, The Lancet, you know, one of our top tier medical journals published a case report of a mother who had a surgical procedure during the birth of her baby boy. They don&#x27;t they didn&#x27;t specify whether it was a C-section or some other surgical procedure, but whatever. She was prescribed Tylenol three for pain. That&#x27;s Tylenol with codeine. And then 12 days later, her newborn son died of an opiate overdose and his blood tested positive for codeine and morphine. Now, what you need to know is that codeine is metabolized to morphine in the body. Like that&#x27;s [00:08:00] morphine is the active agent here. And the case report suggested that genetic differences in codeine metabolism are potentially problematic. In other words, some people are hyper metabolizers of codeine. So whereas if you or I got a dose of codeine, it&#x27;s like, whatever, we get a little bit of morphine from it. There are some people that their body just like turns it all into, into morphine right away. And that can get into breast milk. And this baby, you know, the implication is this baby died. In response to that case report, the American Association of Pediatricians changed their labeling of codeine during breastfeeding as generally okay to use to do not use. And all of a sudden codeine kind of a very mild opiate is essentially off the table. And that had two downstream effects for pregnant women. Number one, there was a bunch of pregnant women who, after having painful C-sections and stuff, got no opiate analgesia whatsoever. [00:09:00]</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:09:00] 800mg of Motrin every six hours.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:09:03] Yeah. Or we&#x27;re told not to breastfeed if they were getting anything stronger than that. And on the flip side, people started using instead of codeine, like straight up morphine or Dilaudid or other opioids that are actually stronger than codeine would have been. So it kind of had these downstream effects, but they had this case report, okay, it just got this case report was just retracted where 20 years later, November 19th. And the reason is that investigations were toxicologists were suspicious about this from the beginning. They were just like, you can&#x27;t get that much morphine into breast milk. You know, the level of stuff in breast milk at the most is whatever it is in in blood, right? So it&#x27;s, it&#x27;s, it&#x27;s, which is very diluted. So it&#x27;s like it&#x27;s very low and toxicologists were suspicious. The coroner&#x27;s report was eventually found in 2010, which showed that the baby had material in its stomach which tested positive for codeine. Now there have been this is an open [00:10:00] investigation. Still, I looked into this. There are no charges filed against anyone, but there is at least some implication that this might have been an exposure that was more than just via breast milk, leading to the current retraction. But this is the problem with like, you know, people don&#x27;t realize that these small errors in very impactful papers can have huge downstream effects. I think obviously the most the most important version of this is the MMR autism paper. Um, also published in The Lancet, also retracted after about 10 or 12 years. Now that paper on investigation, it reported 12 kids who had regressive autism reported to say 12 kids had regressive autism after they got the MMR vaccine. Um. Subsequent investigation showed. I believe that none of them had regressive autism, and certainly none of them developed any symptoms within the two weeks of the vaccination, which is what the paper had originally claimed that was also retracted. But the damage gets done, you know?</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:10:58] Yeah. I think in this [00:11:00] case it is a I find it particularly frustrating because actually, if you saw this case report and you said, huh, we need to know more about this, it&#x27;s actually a very straightforward thing to test. Like take 200 people, take 1000 people who are breastfeeding, give them this or, you know, towards the end of their breastfeeding journey where like, it&#x27;s not a hard thing to test, give them time and see what the.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:11:21] Levels one round.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:11:23] Do, like see what the levels are in their, in their breast milk. And if you do this on a thousand people and you don&#x27;t ever get a high enough level that it suggests a caution, then I, then you don&#x27;t change your guidance or you change it, you change it back. And yet this kind of guidance sort of ends up here. And then many people&#x27;s lives are affected. And my guess is the AAP will not actually change back even though, you know, potentially they should.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:11:48] Yeah we will see. Let&#x27;s end on some good news. A new study out of NYU is showing that among women with breast cancer who underwent surgery for their breast [00:12:00] cancer, those who were prescribed, who also had obesity, that those who were prescribed GLP one had significantly lower rates of breast cancer recurrence and death from breast cancer and all cause mortality. This is a study whose lead author is Morgan Grams. So full disclosure, good friend of mine and an absolutely amazing epidemiologist, probably my favorite M.D., Ph.D. epidemiologist. Not my not my favorite pure PhD, Emily, my favorite MD, PhD epidemiologist, but just methodologically, she&#x27;s, she&#x27;s actually very, very good. So what do you think? Good news. Right? I mean.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:12:35] Yeah, incredibly good news. I mean, not in some ways sort of not hugely surprising given that I feel like every few weeks we get a version of like, we get something that is basically good news about GLP one, but this effect is very large. It&#x27;s very impressive that they see all cause mortality impacts. And the effects on, on breast cancer are, are big. So the, [00:13:00] you know, 26% lower risk of cancer returning. That&#x27;s like a very sizable, a very sizable impact. Um, there are mechanistic reasons to think that this would happen given the role of obesity and in, in breast cancer recurrence. So, um, so really good news. And I think something that is definitely should be on the table for people, you know, who are being treated for especially early stage, but just in general for this.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:13:25] Yeah, there had been some recent reporting about, um, people taking GLP one, having increasingly dense breasts on mammogram, on screening mammography. And that&#x27;s because breast density is inversely proportional to fat content of the breast. So as you lose fat, your breasts get more dense and it can be harder to see small cancers if your breasts are dense. The recommendation, if you have dense breasts on mammogram is to get an ultrasound, so I. That might have dissuaded some women who might have been thinking about GLP ones, you know, for obesity or diabetes. But, um, I think that that&#x27;s, I think the benefit [00:14:00] probably outweighs the risk here for sure.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:14:02] Having an ultrasound of your boobs is like, no problem. It&#x27;s much better than having a mammogram. Actually, just FYI, as a person who&#x27;s had both of them done.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:14:08] I believe you.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:14:11] All right. That&#x27;s it for the health news of the week. Now, what&#x27;s the deal with iron? Do not do that every time.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:14:20] Okay? Okay.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:14:20] Not. That&#x27;s it. That&#x27;s it. That&#x27;s the last one.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:14:23] I mean, there might be.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:14:24] There might be a few more.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:14:25] There might be a few more. But, um, okay, I lied, I did, I did, I did do the iron research this week along with you. Um, Emily, I wasn&#x27;t just googling Arnie quotes, but man, you can go down a rabbit hole.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:14:37] Of Ani quotes.</p>
+                <p class="transcript-line"><strong>Speaker 3:</strong> [00:14:38] Oh yeah, yeah, yeah.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:14:39] That&#x27;s for sure.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:14:40] Um, I do want a episode of wellness actually called What&#x27;s the Deal with your daddy and what does he do? That&#x27;s, that should be one of our episodes.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:14:51] Maybe not the next episode. Okay. Um, so I think we should start with the biology, which you claim to have, uh, [00:15:00] to have understood, um, which is what is, uh, what is iron and what does it do in our blood? Um, I think it&#x27;s kind of an interesting question because of course, like iron is a, it&#x27;s a rock.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:15:13] Um, it&#x27;s.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:15:14] A, it&#x27;s a mineral. Yeah. And, you know, it&#x27;s something that we have to get from our environment. We do not make iron ourselves. And it is really, really important for us.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:15:30] Super important. I mean, not only do we not make it, it has to be made at the center of huge stars that have exploded. I mean, it&#x27;s it&#x27;s kind of amazing. Did you know that iron is the most stable nuclear element? So, like, stars will continue to fuse elements until they hit iron and then like things that are bigger than iron on the periodic table, eventually over time will decay radioactively until they become iron. And so in the inevitable heat.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:15:55] Death and everybody doesn&#x27;t everybody know.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:15:57] That? I mean, everyone.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:15:58] Knows this.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:15:59] But in the inevitable [00:16:00] heat death of the universe, it&#x27;s just like a bunch of photons and iron sitting around. So that&#x27;s fun. In the end, we&#x27;re all iron. So okay, iron is important because it binds oxygen. That&#x27;s what rusting is more or less, right? It&#x27;s a really good element for binding oxygen. And oxygen is really important because we are a we use aerobic metabolism, which is this highly efficient way to turn things like glucose into energy. If we didn&#x27;t do that, we couldn&#x27;t have, you know, we couldn&#x27;t be warm blooded and energetic and have big brains or anything like that. So it&#x27;s, it&#x27;s critically important. It is not the only element that can bind oxygen and be used in biology. So copper can do it. And there are some animals like squid and horseshoe crabs and spiders, who actually use copper instead of iron to bind oxygen and carry around their body.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:16:44] Yeah. You need something that basically has can like move, move single electrons. Yeah. And iron is a good option for moving single electrons. Copper can also do it. The vast majority of of animals and plants and and organisms use iron rather than copper. [00:17:00] Because when this evolved there was a lot of iron around.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:17:03] Right? Right. But this is why horseshoe crab blood is is blue and stuff. Yeah. Anyway, um, iron in humans sits. So I&#x27;m only going to mention this kind of boring chemistry because you&#x27;ll hear about it a lot, not just from us, but from other wellness influencers. So iron isn&#x27;t just like free floating around your blood. It gets shepherded around in this chemical called heme. That&#x27;s where hemoglobin gets its name. And heme sits inside a protein called hemoglobin in your red blood cells. That&#x27;s what helps your red blood cells carry oxygen. And in one other molecule, a protein called myoglobin. Myo means muscle. And so muscle has its own special version of a heme binding protein. Because muscle is one of the things that like, needs a lot of energy and a lot of oxygen and electrons being shuttled around. So it has its own specialized guy. Watts. You know, kind of important. What will come up again is that iron gets stored in your body in this protein [00:18:00] called ferritin and ferritin. Your ferritin level is sort of a good proxy for your like total body iron storage, your, your bank account of iron, if you want to think of it that way. And we&#x27;ll get to what the numbers of ferritin are normal and stuff, but that&#x27;s. So remember, ferritin is kind of like how much iron do I have sitting around. And then it gets shuttled from various places, your liver and one cell to another in this transporter protein called transferrin. But really, ferritin is the thing you&#x27;ll hear about most when you&#x27;re talking about iron deficiency and stuff. So we&#x27;ll focus more on ferritin, although it&#x27;s kind of a total, uh, a total marker.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:18:36] Yeah. Let me, let me put sort of one, one addition on top of that for people who are monitoring their iron. So when we talk about anemia or we talk about iron testing, people often get the sort of official definitions for those involve your hemoglobin, which is basically a metric of how much iron is flowing around your body.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:18:56] In your red blood cells. I mean.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:18:57] In your red blood cells and that number [00:19:00] that is pulling from your ferritin. And so you can have very low ferritin numbers, very low storage and reasonable hemoglobin numbers. But the low ferritin is kind of an early signal. So this is I think this is a you want to think about like the ferritin almost as like the bank and the hemoglobin is the money in your wallet.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:19:22] I that&#x27;s a great way to put it. And I think something that often gets overlooked when people are talking about iron deficiency, they&#x27;re like, well, you&#x27;re not anemic. Like your hemoglobin is fine. You&#x27;re not anemic. Your red blood cell counts fine. Therefore you&#x27;re not iron deficient. Potentially not true. Potentially not true.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:19:36] Potentially not true. Okay. So we&#x27;re going to get into those numbers. And I mentioned at the top that we cannot make our own iron. And we also only get rid of iron through bleeding and shedding of our cells. So if you think about monitoring your amount of iron, this will kind of come back again. Like you need to be taking in the right amount. And as you are bleeding, you are [00:20:00] losing some of it. But if you like had too much of it, there would be sort of no way to get rid of it other than, than bleeding. And I think that organizes a lot of both. Who needs more iron? And, you know, some of the risks about having too much iron.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:20:12] And evolutionarily, that lack of excretion mechanism speaks to how important it is and how rare iron. I mean, iron is not a rare element, but it is like it&#x27;s not the easiest thing to get in your diet. And I&#x27;ll contrast that with something like sodium salt, which has an exquisitely regulated excretion mechanism. So, you know, Americans eat on average five grams of salt per day. And then there are like some like isolated tribes in the Amazon that eat like 50mg of salt per day. And so we need to excrete basically five grams a day. And they need to excrete just 50mg a day. And your body can handle that. No problem. Whereas iron is like, nope. Like it&#x27;s just going to sit in you. It&#x27;s that important unless you&#x27;re bleeding and stuff. And of course, in evolutionary history, we might have bled a little bit more. And of course, pre-menopausal women [00:21:00] have a monthly cycle that eliminates some iron.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:21:04] Yeah. So everyone should be thinking about their iron. But the groups that I think are most important are people who bleed a lot basically. So in pregnancy, actually you&#x27;re you&#x27;re using iron for many things. You&#x27;re generating a lot of additional blood volume. So iron deficiency in the first trimester is about 7%. It goes up to 14% in the second trimester, almost 30% in the third trimester. So a lot of people in pregnancy are are iron deficient. Menstruation in general produces iron deficiency. So ferritin rates on average are about half in premenopausal versus postmenopausal women and even lower than in men. Babies are also sometimes iron deficient because not a lot of iron in breast milk. So this is why people are often told to give their babies an iron supplement. And all of these are kind of organized around people who are either like needing a lot of needing to produce a lot of additional [00:22:00] blood, not consuming very much iron in their primary foods or just bleeding a lot.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:22:08] Um, most prenatal vitamins do contain iron. I was, I was looking into that a little bit, um, which is, which is good. So plenty of reasons to take your prenatal vitamins.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:22:18] All right, so tell me how, how many people are anemic and what is a good number? Like let&#x27;s, let&#x27;s ground this in some numbers about some numbers.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:22:29] Let&#x27;s say, yeah, let&#x27;s do numbers. You&#x27;re going to get this tested. We&#x27;ll do numbers. So we&#x27;ve already telegraphed that anemia is more rare than iron deficiency. But you are not in your routine blood tests. Your typical like the CBC, the complete blood count is going to give you that number on hemoglobin, which is basically a proxy for how many red blood cells you have. That&#x27;s if you&#x27;re anemic or not hemoglobin. It will not give you iron information. That&#x27;s a separate test. So anemia is relatively uncommon. The thresholds for anemia [00:23:00] are a hemoglobin less than 12g per deciliter. For nonpregnant women it&#x27;s 13 for men and 11 in pregnancy. Um so there&#x27;s a little bit different thresholds there. If you take for example, a study of Nhanes study here of us females, um, age 12 to 21, 6.3%. So these are menstruating women obviously. Well, not necessarily at age 12, but many were menstruating. 6.3% had iron deficiency anemia, so their hemoglobin was low. That&#x27;s like, you know, an overt an overt evidence that your iron is too low. But 40% were iron deficient. And the way this is often defined is based, as we said, on ferritin, that&#x27;s that like sort of how much iron you&#x27;ve got going around. And the truth is there is some debate about what level is normal here. The Nhanes defined iron deficiency as a ferritin under 25. And so at that threshold, [00:24:00] 38.6% of these women were iron deficient, had ferritin under 25. There is some data and we&#x27;ll get to this that even ferritins under 50. You know, a higher. But maybe on the lower side, ferritin still might have some effects. And I wonder we might end up debating this a little bit. Emily. But like, you know, above 50, you&#x27;re probably fine when you start getting south of 50. You know, we want to raise our eyebrows a little bit. And then when you&#x27;re under 25 or some, some labs will use 20 as like overt iron deficiency for ferritin.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:24:32] Yeah. Ferritin discussion is very interesting to me as a master&#x27;s runner because it&#x27;s very the master&#x27;s lady running community loves to discuss this. And they think that the ferritin line should be 150 billion. I mean, literally like people are like 50. Oh my God, you&#x27;re basically dead. And so as.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:24:54] Much iron as possible.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:24:55] Just as much as possible. But I do think there is a, there is a sort [00:25:00] of case that this was this has been under Underemphasized. And the case is really that, you know, low storage then translates to anemia. If somebody has a ferritin that&#x27;s 20 even if their hemoglobin looks okay right now, they&#x27;re going to headed in a bad headed in a bad direction. And a lot of these moves in, in ferritin do seem to reflect this need for more, basically more backup. And even especially if we think about something like pregnancy, you&#x27;re going to go into pregnancy and you&#x27;re going to need more of this. It&#x27;s really good to have it topped up to have the bank account topped up before you, before you get in here. But like in any, like in any cutoff, if you said the cutoff should be 50, I think you get something like 75 to 80% of people being iron deficient. It&#x27;s not really clear that most people would benefit from increasing their iron, their ferritin, to, you know, 100 or something from, uh, from 50. [00:26:00]</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:26:00] Yeah. And I, you know, it is abundantly clear that if you have iron deficiency anemia, you need iron. Um, I don&#x27;t think anyone&#x27;s going to argue with this. We&#x27;ll talk about how to get that iron that&#x27;s there is some debate there, but I think it&#x27;s a really fascinating question to ask whether there&#x27;s benefit of supplemental iron in people who don&#x27;t have anemia, but do have a low ish ferritin. And I think the best data we have here, maybe the only data we have here is really in women. And the data focuses much more on fatigue than any like more easily, more easily quantifiable metric. Um, so the first thing to ask is like, why? Like, can you be tired? Can you be fatigued because you don&#x27;t have enough iron even when your hemoglobin is fine, right? Because in the context of a low hemoglobin, like you&#x27;re not carrying enough oxygen to your tissues, [00:27:00] well, sure, you&#x27;re going to be fatigued. You know, like take someone with a hemoglobin of eight. They&#x27;re just not going to be able to run very far. But if your hemoglobin is fine, you know, why would iron matter? Like, sure, you might be in trouble in the future, but why would people feel fatigued?</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:27:14] Yeah. And I think this is a place where, like I, my sense is we don&#x27;t have a totally complete understanding of the biology because iron is so important, like calcium or something else. Our bodies are like really, really, really carefully titrating. So you could imagine that your body would say, look, my ferret is getting kind of low. Maybe I&#x27;ve moved into a low iron environment. I want to be careful with my usage of the iron in the hemoglobin in some complicated way, because I&#x27;m afraid I&#x27;m going to run out and then I won&#x27;t be able to run my brain, which is like my main.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:27:49] Yeah, yeah, yeah.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:27:50] So like in, in, in a sense, it seems like why would this happen? And also, I can imagine, given how biology works, that it might.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:27:58] I totally agree. And [00:28:00] we do know iron is necessary. Like iron also operates independent of hemoglobin and myoglobin. There are issues in the mitochondria and stuff. So I do think it&#x27;s plausible here. I do want to say that aside from just fatigue, which I don&#x27;t know, we all have some fatigue. There are other symptoms of iron deficiency that can occur before overt anemia develops. Exercise intolerance. That&#x27;s sort of like fatigue. Hair shedding. Pica, which we talked about in a prior episode, which is sort of unusual cravings, particularly craving ice despite the fact that ice doesn&#x27;t really have iron, but that there&#x27;s some reason that that will occur. And then oftentimes what people don&#x27;t realize is actually restless leg and restless leg syndrome is classically associated with low iron stores. So if that, if you&#x27;re hearing that and saying like, oh my, they&#x27;re describing my life, then maybe you want to get your iron tested. We do have a nice randomized trial. We like a randomized trial of exactly the population I would want to test. This appears [00:29:00] in the Canadian Medical Journal. In 2012, 198 women aged 18 to 53. So mostly premenopausal women from a French French primary care. They all had a normal hemoglobin so not anemic. But they all had a ferritin under 50. So lowish iron and they were randomized to get 80mg of iron a day. Just supplement oral supplement versus placebo for 12 weeks. And the fatigue score decreased 47.7% in the iron supplement group and 28.8% in the placebo group. We know that placebo works. So that&#x27;s fine. But 47.7 is a lot greater than 28.8. Hemoglobin did go up a tick in the iron group, up by 0.3g per deciliter, which is, I think speaks, Emily, to your hypothesis that your body is sort of like shepherding its iron where it needs it. And it&#x27;s like, oh, I&#x27;ve got a little more iron now. I can like boost my hemoglobin. I can spend a little bit on hemoglobin [00:30:00] right now. I think that&#x27;s probably true. Um, but there was no difference in overall quality of life scores depression or anxiety.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:30:09] This is a hard I will say this is a hard thing to placebo control. Is anyone who has taken iron supplements know they turn your poop black. And so it&#x27;s it&#x27;s a, you know, we sort of think about our ideal placebo control. You would not know what you&#x27;re on. And this is something where like, it causes some GI symptoms and turns your poop black in a way that is like really obvious. Yeah. And so I, this is interesting and suggestive. The effects, my guess is, are even sort of smaller than the already fairly small effect when we look kind of overall in some reviews and analysis, like maybe some small effects in these, uh, in, in these directions.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:30:50] Yeah. And what we do know in these cases where there&#x27;s no anemia, like we have no data that shows that iron supplementation can increase, like quantifiable things like the [00:31:00] VO2 max, um, you know, exercise tolerance and things like that. Subjectively, yes, but subjective effects are much more susceptible to the placebo effect than non Not.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:31:11] The thing that would be that would be sort of interesting here, is to map a little bit more through the kind of like declining ferritin into hemo, because we know that hemoglobin in the range of anemia causes like very significant fatigue and other symptoms. And so the, the question of, you know, do you, if you take people with low ferritin that&#x27;s falling and you supplement some and you don&#x27;t supplement others, can you stave off anemia, which is what you would would expect and is probably is probably true. And so for me, that&#x27;s the strongest evidence for supplementing in a case of low ferritin is so you don&#x27;t get to be a person who has it.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:31:47] Right? Right. Absolutely. Um, let&#x27;s because we keep saying anemia, anemia, anemia, I don&#x27;t want to give the impression if you are anemic that you are necessarily iron deficient. There are other things that cause anemia besides iron [00:32:00] deficiency. Although to be fair, iron deficiency is the most common cause of anemia. So I just want to, you know, say it out loud. There are other vitamins and stuff that can cause anemia like B12 and folate deficiency. Chronic inflammation can actually cause sequestration of iron and like make it not available to red blood cells. Um, this is a sort of fascinating thing. We often deal with, uh, in kidney disease patients because there&#x27;s a, there&#x27;s a chronic inflammation that goes along with that. So, you know, we&#x27;re talking about iron. And I think so far people would say, okay, well, there&#x27;s the vibe here is iron is a pretty good thing. It&#x27;s clearly crucially important evolutionarily. Emily&#x27;s Masters Running Club loves it and wants it as high as possible. We actually worry as physicians because there&#x27;s another group of organisms that really like iron, and that&#x27;s bacteria and viruses. Um, so bacteria and viruses scavenge iron from your blood to help them grow. They have, they need iron [00:33:00] just like we do. And we actually have some concerning randomized trial data, The population level data. So this is a trial that occurred kind of an amazing trial in an island called Pemba, which was a malaria endemic region. And they randomized 25,000 kids in this area to get iron supplementation versus not. And this was an area with poor nutrition, right, where you&#x27;d argue like, oh, iron supplementation is probably important.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:33:32] They&#x27;re not getting enough. You know, this would be a good thing. And the trial was stopped early because the kids who got iron supplementation had an increased rate of hospitalization by about 12% compared to the kids who got placebo and mostly due to malaria. And the death rate was slightly higher, although not statistically significantly so. And the so they stopped the trial because actually this iron is helping the malaria out [00:34:00] a little bit. And so it&#x27;s not all it&#x27;s not all a panacea. And one of the reasons that your body, when it&#x27;s inflamed, sequesters iron is to keep it away from bacteria and viruses. And so I just find it really fascinating. So we&#x27;ll see. Anemia in patients, for example, with chronic kidney disease whose ferritin levels are like, you love them. Emily. 500 700 800. And that is because chronic inflammation is driving up your storage system to like, keep it away from bacteria. But at the same time, it&#x27;s keeping it away from your red blood cells. And you can get anemia on that on that basis. Other people who can kind of run low iron aside from menstruating women, vegetarians, because we will get to this, but we absorb iron from animals better than we do absorb iron from plants. People who take proton pump inhibitors and other antacids because you need acid to help absorb iron. People with celiac disease, we touched on that in a prior study because iron deficiency might be the only sign. [00:35:00] But generally.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:35:02] I will say there are. There is a fair amount of anemia in older adults. Actually more so in older men than older women. This needs a more complicated workup, typically because it is, uh. It is sometimes because of gastrointestinal blood loss, and it is sometimes because of B12 deficiency. And it&#x27;s, you know, in a man in his mid 70s, anemia is not because of, you know, heavy periods or something. And so that that kind of needs a little deeper understanding to make sure there isn&#x27;t something more significant going on.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:35:36] But this episode is about iron. So we&#x27;re going to zoom back into iron and where you can get it. And we&#x27;ll do that right after a break.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:35:50] Okay let&#x27;s talk about where we can get our iron. The best place to get your iron is at dinner with RFK Jr, with the giant steak that&#x27;s at [00:36:00] top the top of the food pyramid that has so much iron in it.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:36:05] It does. I mean, it does so. So yes, I think it&#x27;s in people&#x27;s mind that that&#x27;s where you get your iron right. Red red meat. And that is not wrong. The thing that makes red meat red is myoglobin. And that&#x27;s got heme in it. And actually the absorption of iron when it&#x27;s bound to heme is quite a bit better than when iron is just sort of free floating in your intestinal tract. So sorry for vegetarians. It is true that sort of gram for gram, you&#x27;ll get more, you&#x27;ll absorb more iron if it&#x27;s heme iron, if it&#x27;s from an animal than if it is non-heme iron. But that&#x27;s okay. There are plenty of non-meat places to also get iron.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:36:47] Yeah, there&#x27;s iron in beans. Uh, there&#x27;s iron in lentils. There&#x27;s iron in fortified foods. So fortified cereals have, uh, have a good solid amount of iron in them. Um, actually, [00:37:00] in some cases, fortified fortified cereal is a great place to get your vitamins and minerals. Total cereal. I mean, it&#x27;s like it&#x27;s an ultra processed food, but it&#x27;s full of the processing has added a lot of different things into it.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:37:14] Do you have a cast iron pan?</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:37:16] I do have a cast iron pan. You know what I cook on it. It&#x27;s burgers.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:37:22] Um, believe it or not, there is reasonable quality data that cooking on a cast iron pan adds a non-trivial amount of iron to the food that you eat, particularly if you&#x27;re using acids in your pan. So you think you know, lemon juice and stuff like that. Um, there have in fact, been studies that have shown that switching to cast iron increases hemoglobin in people with iron deficiency. And I love my cast iron pan. Um, I, you know, it retains its heat. It&#x27;s great to cook with and they&#x27;re super cheap. So you know, get yourself a cast iron pan.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:37:53] But that&#x27;s actually not that. Just if you&#x27;re anemic, don&#x27;t rely on that.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:37:56] Oh, yeah. No, sorry. Please don&#x27;t sue [00:38:00] me for.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:38:00] Please don&#x27;t sue.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:38:01] Me for his advice. Advice?</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:38:03] Don&#x27;t worry guys. Don&#x27;t worry guys, it&#x27;s fine. Just get a new pan. Um, one thing to note, just for the for the parents, uh, around here, um, one of the reasons that as kids age out of formula and breast milk into solid food, parents are told to limit the amount of milk that kids get is that milk is not good for iron. Having a lot of milk is not good for iron stores. And so if kids are drinking a huge amount of milk in a day, if it&#x27;s like their primary food, they are likely to end up with with low iron. So that is why you are told as your kid ages, to give them less milk and more regular food.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:38:44] Um, in terms of some food that, uh, that does have iron, aside from the red meat, we talked, um, that we talked about, um, white beans, lentils, etc.. Um, iron does require to be well absorbed. It requires some cofactors and I have a great influencer clip, which [00:39:00] illustrates, you know, again, some of the problem with what you&#x27;ll see out there on Instagram. Let me play it for you.</p>
+                <p class="transcript-line"><strong>Influencer:</strong> [00:39:04] If you&#x27;re still taking iron supplements and you still have dark under eyes, hair shedding, brittle nails, and cold hands and feet. As a pharmacist, I see this mistake all the time. It&#x27;s not that you need more iron, it&#x27;s that your body isn&#x27;t absorbing and utilizing it well. So focus on these three things. First, you want to switch your iron. I like iron bisglycinate because it absorbs well and it&#x27;s way more gentle on your gut. Second, iron doesn&#x27;t work alone. You need co-factors like B12, folate, copper to actually build healthy blood. Without them, you can take iron and still feel exhausted. That&#x27;s why I like beef organs. Doctor Stephanie&#x27;s beef organs specifically are so great because it includes spleen, which most formulas leave out, and that&#x27;s one of the richest natural sources of heme iron, the easiest form of iron for your body to absorb and use the nutrients that help your body actually use it. And it&#x27;s available exclusively at target. Third, support absorption. High cortisol can impair digestion, which makes minerals harder to absorb.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:39:56] Okay.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:39:57] Uh, yeah. I mean, we didn&#x27;t even mention spleen. [00:40:00] Why didn&#x27;t you mention the need for spleen?</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:40:03] Uh, Alexi, stop spleening me. Okay, so I just. I saw this clip and I was like, this is so illustrative of the problem with wellness influencers out there, which is like, okay, there&#x27;s a kernel of truth here. There are co-factors that make iron more important to absorb. I&#x27;ve already mentioned acid in general, like stomach acid is is required for iron absorption or some amount of acids. Um, vitamin C actually is this is true. So the more vitamin C you eat along with your iron, the more gets absorbed. And you can get vitamin C from citrus fruits or bell peppers or things like that. So you know, you want to like grill some peppers up on your steak. That&#x27;s delicious too. All this other stuff is just now we&#x27;re just selling, right? We&#x27;re just selling, first of all, a form of iron, ferrous glycinate that she says is better absorbed. There&#x27;s no evidence for that, but it is much more expensive, obviously shilling for like, I don&#x27;t know, target or this brand or big spleen.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:40:56] Or whatever, like. Yeah. And.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:40:58] And it does have that element [00:41:00] of like, I&#x27;m a pharmacist. So therefore dot, dot, dot, and I&#x27;m sure this is a lovely person who&#x27;s, you know, who believes what she&#x27;s saying. Like, I, I&#x27;m never sure if it&#x27;s if, if they&#x27;re true believers or grift, but if you really look at the data, there is not a lot of differentiation at all between all the different iron products aside from price. And then certainly all this other, you know, folate, B12, other vitamins that you can buy X, Y, Z. Yeah, vitamins might be good, but they have nothing to do with this really, except for vitamin C. All right. I just want to get that out there.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:41:32] Yeah. So, uh, so if you need iron beyond food. Yeah, you you should get it in a pill. Um, I would say one, one caution about iron pills is that people sometimes find them quite difficult on their GI system. So there&#x27;s a little bit of experimentation, like not with spleens, but like with, you know, among the relatively inexpensive forms of iron which you can get everywhere. Many [00:42:00] of them come along with vitamin C, some of them are gentler on your stomach. So if you start taking an iron supplement and it doesn&#x27;t work for your GI tract, try a different one. Uh, because most people can eventually find that they tolerate it, but it does. It does both turn your poop black and sometimes bother people&#x27;s stomach.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:42:19] Yeah, I mean, that definitely just don&#x27;t spend too much money on this. Like iron is not special like it is. It is very abundant. Um, you should not be, you know, paying through the nose for this.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:42:32] So there is another way to get iron if things are very grim. And I mentioned this in, in part because, you know, for people who are like, like late in pregnancy with very significant, you know, like low hemoglobin anemia, sometimes it&#x27;s really sort of like too late to raise your iron stores with pills, and you want to have good iron stores for birth because you lose a [00:43:00] lot of blood through birth. And postpartum is a high risk period for this. And at that point you can use IV, you can use IV iron. It is, uh, raises your hemoglobin real fast. And that is, you know, this is a well known way to, to raise iron, but not it&#x27;s not like an influencer. It&#x27;s not like one of those things where you want to like go, you know, do like iron.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:43:24] Oh, like at a health spa type of thing.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:43:26] Yeah, exactly. Like where you&#x27;re on like a bachelorette party and they have like an IV fluid thing. Don&#x27;t do your iron like that. It&#x27;s like, like with a doctor.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:43:32] Yeah, yeah. Definitely not. And A it is expensive. B because IV stuff is always going to be it&#x27;s got to be sterile and all that kind of thing. B there are several different formulations and they have different rates of hypersensitivity reactions. So like acute allergic reactions from the infusion. So you do kind of need to be monitored. The marketing is that the newer formulations have less anaphylaxis and hypersensitivity than the older formulations. I dug into that a little bit and actually couldn&#x27;t find data supporting that. You know, some [00:44:00] of these new ones are that much better than, than old stuff like Iron dextran. But in any case, it is out there and it&#x27;s out there for people. You know, it doesn&#x27;t have to be the most dire situation. If just if, if you do need iron and the GI side effects from oral iron supplementation are, are too difficult. Like by all means, talk to your doctor. One other note on oral supplementation as kind of a fun bit of biology is that, um, your body does, although it has no mechanism to excrete iron, it does have a mechanism to limit the absorption of iron. And that&#x27;s a protein called hepcidin, which when more hepcidin is around, it tells your gut like don&#x27;t absorb iron and eating iron increases hepcidin. So there&#x27;s a negative feedback loop between taking in iron and your hepcidin level. And so there&#x27;s some thought that if you are supplementing with iron, you know, these kind of higher doses, pills, you might do it every other day instead of every day to sort of give the hepcidin a chance to calm down. Not great evidence for this, but it does make sense. And it might also help [00:45:00] with the GI side effects because, you know, the constipation stuff that comes with iron, maybe you give it a day off. So just something to think about if you&#x27;re taking oral iron.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:45:07] Okay, so now I want to talk about what happens if you have too much iron. Because when we talk about vitamins and minerals, when we talk about vitamins, there are many vitamins, vitamin C being a good example where like, you really can&#x27;t overdose. Like it might be stupid, it might not have any impact, but all it&#x27;s going to do is make your pee just more and more expensive as you consume, you consume more of it. I mean.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:45:33] Okay, but there&#x27;s a nephrologist listening right now who&#x27;s going to be like, what about oxalosis of the kidney? In the case of extreme vitamin C overdose? And yes, I see you other nephrologists and I feel your oxalate nephropathy deeply. But yes, it&#x27;s hard to overdose on vitamins.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:45:48] It&#x27;s hard. It&#x27;s hard to overdose on vitamin C, but that is not as true of the the minerals. Um, because your, your body is like, it&#x27;s, it&#x27;s keeping it in, in stasis, [00:46:00] in stasis here. Um, and is there sort of two things to say? So one is the question of, for someone with a normal set of iron stores, should you be taking supplements? And I&#x27;m told you have a clip.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:46:16] I yeah, let me just play it.</p>
+                <p class="transcript-line"><strong>Influencer:</strong> [00:46:18] The lowest my iron ever was. It was at a 14 ferritin. This is last year in September it was 36 I believe ferritin for my recent blood results from the last three months. My iron is at 71 ferritin. I more than doubled my iron over time. And I&#x27;m gonna tell you how to grow your hair.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:46:39] It gives me hair like that. I am on board.</p>
+                <p class="transcript-line"><strong>Influencer:</strong> [00:46:43] For the day.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:46:44] This is too expensive.</p>
+                <p class="transcript-line"><strong>Influencer:</strong> [00:46:45] Vitamin C see 100mg and then also taking grass fed beef liver supplements next into my liquid supplement shot vitamin D3 two droppers full the wampole multivitamin [00:47:00] liquid, a tablespoon. I just kind of eyeball it. Pumpkin seed supplements capsules. Omega three, six and nine. I also take the Ducray and A capsules for my hair that help with the hair shedding.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:47:15] That person is taking too many things.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:47:17] This is. I just wanted to bring this out to be like, okay, please don&#x27;t overdo this, you know? Yeah.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:47:25] There&#x27;s like something she starts at a ferritin of 14. It&#x27;s like, yeah, at that level, you should be supplementing maybe at a fair enough. Your ferritin is 71. Like you&#x27;re good.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:47:34] And also.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:47:34] You don&#x27;t need to supplement.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:47:36] The 30 other things. I don&#x27;t know, it&#x27;s just easy to have these things run your life and the sheer expense associated with that. Although for those of you not watching on video, this lady&#x27;s hair, my goodness.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:47:45] It&#x27;s really.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:47:45] Nice. She is. She has great hair. Um, so you can have too much iron. Um, there is a condition, genetic condition called hereditary hemochromatosis, which is the actually most common genetic [00:48:00] disease in northern European population, um which is essentially a mutation in hepcidin. So that regulatory protein that says like stop absorbing iron in your gut. Like that&#x27;s knocked out in this disease. And so people absorb iron in an unregulated fashion, that iron gets deposited in the liver and that can lead to cirrhosis and liver failure. And because there&#x27;s no good way to excrete iron. Emily, what do you think the treatment is for people with hereditary?</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:48:29] I bet it&#x27;s.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:48:30] Bleeding. It&#x27;s bleeding. It&#x27;s, uh, frequent frequent blood donation. Um, so one of the few things we still modern medicine still uses, like bleeding for is hereditary hemochromatosis.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:48:42] This is okay not to like This comes up some in running because actually having a very high iron level is, is good for like having like a lot of hemoglobin is like good if you&#x27;re a, if you&#x27;re a runner. So actually, if a reasonable number, I think probably disproportionate [00:49:00] number of like elite runners who have this particular mutation and then have to be careful about their iron because, uh, it&#x27;s helping them, but you can have too much.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:49:11] Totally.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:49:12] Anyway. So that is a place where it would be where it would be dangerous. There&#x27;s also a lot of places where this is useless. I mean, again, this is it&#x27;s like subversion of the dose makes the poison, which is more like if you don&#x27;t have enough of this, it&#x27;s very important. But if you have enough, that&#x27;s fine. You&#x27;re not, it&#x27;s not more is better.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:49:31] Like, like, like most vitamins, honestly.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:49:34] Like most vitamins, it&#x27;s not more is better. And here it&#x27;s a place where more could be worse. And you talked about, I think the most extreme example of this, which is the kids and and malaria where Moore was was worse. There also have been iron poisoning deaths, although much less now than than once after they have changed dose packaging. But in the past, this was a common cause [00:50:00] of poisoning in small children, not common. This was an occasional cause of poisoning.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:50:06] We don&#x27;t want any poisoning in small children, though.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:50:08] We don&#x27;t want any poisoning. Do you know why? You mentioned, uh, you mentioned the bacteria and viruses. And so I want to end on what I think is an interesting note about almost all animals and organisms are iron hoarders. Like are basically like, like they sort of need more iron than they, than they could get. And you might wonder why, since some animals evolved to use copper, like why did we all evolve to use iron? Why did all these cells evolve to use iron for their electron transport when there are other things that they could do. And do you want to know why I do?</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:50:45] I would have assumed it&#x27;s just like because iron, there&#x27;s more iron around. Is that not true?</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:50:49] There was more iron around. But why now? Is there not so much iron around?</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:50:54] Is there not so much iron? Is it all in us?</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:50:57] When this evolved, it was before the [00:51:00] Great Oxygenation event of 2.4 billion years ago. And at that time, when things got more oxygenated, more of the iron is stored in a less accessible form because it gets oxygenated, it turns to rust. So more of the iron in the environment turned to rust. And so the amount of iron that&#x27;s available for usage among people and plants and other organisms is smaller. And as a result, many organisms sort of hoard iron and could use more of it.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:51:28] Oh my gosh. All right. That is fascinating. And that thank you for mentioning my favorite oxygenation event of the past.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:51:36] So my favorite one, but it&#x27;s a good one.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:51:38] All right. With that, Emily, I&#x27;ll smash or pass.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:51:46] I am a like, strong smash on getting your iron tested. I think that people should have a have a hemoglobin and ferritin test as part of their regular blood work so they can supplement if they need.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:52:00] I [00:52:00] am also a smash. Um, I will point out that the European Health Agency recommends universal ferritin screening for pre-menopausal women. So our Uspstf does not. The hematologic society does. Um, definitely. I think certainly for premenopausal women, you probably want to know what your ferritin is. And if it&#x27;s low and you think you&#x27;ve got some of these symptoms giving iron supplementation, the cheap stuff is fine. A try is totally reasonable. I&#x27;m a smash.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:52:30] Awesome.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:52:31] When we come back true, false or batshit crazy. All right, we are back with our new game, true, False or Batshit Crazy, where Emily and I show each other a real clip from a real influencer, and the other person has to decide whether it&#x27;s true, false, or batshit crazy. If you have a clip that you would like us to play in this game, please send it to us. You [00:53:00] can find a link at our website, wellness.fm.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:53:04] And I&#x27;ve got a great video for you. Um, about, uh, magic fruit. Let&#x27;s go.</p>
+                <p class="transcript-line"><strong>Influencer:</strong> [00:53:11] People who eat strawberries about a cup of strawberries a day over the course of a couple of weeks will also change mental state. It&#x27;ll actually lower depression, improve cognition, specifically improve memory. Basically, if you want the most potent ellagic acid, this was studied by horticulturalists in England. You want to have organic strawberries because they&#x27;re the ones that have to defend themselves against Mother Nature just to stay robust. So they actually have the greatest hermetic generation of these polyphenols. So when we eat them, we get a benefit that the plant doesn&#x27;t need any more. Now we get the benefit from it. And it turns out that the organic strawberries have the most.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:53:46] Is one cup of organic strawberries a day. A cure for depression? True. False. Batshit crazy.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:53:51] Uh, okay, that is false. I know right off the bat that anyone saying any one type of food does anything is [00:54:00] false a priori, so that is false. What I am not sure about is more interesting. I mean, strawberries are great and I love them and they do make me happy. And polyphenols, you know, are a thing and have some antioxidants or whatever. I don&#x27;t know what the ellagic acid is that he mentioned, so I&#x27;m going to say false overall, but strawberries are still tasty. What&#x27;s the truth?</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:54:21] Um, this is all a bunch of crazy bananas. I mean, it&#x27;s certainly not true. And I couldn&#x27;t really find any evidence for what he is saying about the horticulturalist. This sort of seems like one of these examples where you like, take something, which I guess is maybe is in some obscure horticultural thing and like decide it&#x27;s relevant for people. Um, I, for me, this is such an interesting example of the way that people sort of talk about these foods and use these sciencey words. And then it&#x27;s like, but definitely not. Definitely not.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:54:57] I mean, my, my major question is, [00:55:00] are strawberries a good source of iron? I&#x27;d get in one last time.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:55:10] That&#x27;s it for today, everybody. Stick with us next week when we will ask, what&#x27;s the deal with tuberculosis? I am so excited about talking about this.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:55:18] It&#x27;s gonna be great.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:55:20] Well, yes.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:55:21] It&#x27;s gonna be great.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:55:25] Well, this actually is produced in association with iHeart media. Our senior producer is Tamar Avishai. Our executive producer at iHeart is Jennifer Bassett. Our theme music is by Eric Deutsch, and our content is for educational purposes only.</p>
+                <p class="transcript-line"><strong>Perry:</strong> [00:55:39] If you like the show, help other people find us. Leave a rating and review on Apple Podcasts or your podcatcher of choice and help us spread the word about the show. You can follow us on Instagram at pod. And don&#x27;t forget, we want to hear from you. Head over to wellness.fm and leave us a question for our mailbag or suggest a topic for a [00:56:00] future show.</p>
+                <p class="transcript-line"><strong>Emily:</strong> [00:56:01] We&#x27;ll let the influencers have the last word.</p>
+                <p class="transcript-line"><strong>Influencer:</strong> [00:56:03] You need iron to make dopamine so low. Iron girlies are typically low mood, low energy, sad girlies. So this is your reminder. Take your iron, eat your iron. You literally need it to be happy.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Wellness, Actually. All rights reserved.</p>
+    </footer>
+</body>
+</html>
